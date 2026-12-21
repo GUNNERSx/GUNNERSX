@@ -1,52 +1,50 @@
 <!-- Banner -->
 <p align="center">
-  <img src="./banner.jpeg" alt="GUNNERSx Banner Image" width="100%" />
+  <img src="./banner.jpeg" alt="GUNNERSx Banner" width="100%" />
 </p>
 
-<!-- Header -->
-<div align="center">
-  <h1>
-    <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="28" alt="wave" /> 
-    Hi there, I'm DiacK!
-  </h1>
-  <p><strong>IT Systems Maintainer • Network & Cybersecurity Enthusiast • Web Developer</strong></p>
-  
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=GUNNERSx&label=PROFILE+VIEWS&color=441350&style=for-the-badge" alt="Profile views" />
-    <img src="https://img.shields.io/badge/Focus-2027_Innovation-c56a90?style=for-the-badge" alt="Focus 2027" />
-  </p>
-</div>
-
----
-
-<!-- About Me Section -->
-<table width="100%">
+<!-- Header Section -->
+<table border="0" width="100%">
   <tr>
     <td width="65%" valign="top">
-      <h3>👨‍💻 About Me</h3>
+      <h1>
+        <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="32" alt="Sunglasses Emoji" />
+        Hi, I'm DiacK!
+      </h1>
+      <p><strong>IT Maintainer • Network & Systems Administrator • Web & Cybersecurity Enthusiast</strong></p>
       <p>
-        Welcome to my GitHub! I am an IT professional specializing in <strong>system maintenance</strong>, <strong>network infrastructure</strong>, and <strong>cybersecurity</strong>. Heading into <strong>2027</strong>, my focus is on bridging robust infrastructure with modern web development and automation.
+        Welcome to my GitHub profile! I am an IT professional focused on building reliable infrastructures, 
+        securing systems, and developing modern web applications. Constantly exploring new technologies 
+        and pushing boundaries through code.
       </p>
-      <ul>
-        <li>🛠️ <strong>Core Expertise:</strong> Hardware diagnostics, troubleshooting & network administration.</li>
-        <li>🔐 <strong>Security:</strong> Passionate about ethical hacking, CTF, and reverse engineering.</li>
-        <li>🌐 <strong>Building:</strong> Exploring modern web frameworks, APIs, and MCP servers.</li>
-        <li>🎮 <strong>Mindset:</strong> Gamer at heart — driven by strategy, curiosity, and continuous learning.</li>
-      </ul>
-      <p><em>"Every day is an opportunity to optimize, secure, and build something better."</em></p>
+      <p>
+        <img src="https://komarev.com/ghpvc/?username=GUNNERSX&label=PROFILE%20VIEWS&color=441350&style=for-the-badge&logo=star" alt="Profile views" />
+        <img src="https://img.shields.io/badge/Focus-2027%20Roadmap-c56a90?style=for-the-badge" alt="2027 Roadmap" />
+      </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png" width="85%" alt="Night Owl Illustration" />
+      <img src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png" width="220" alt="Night Owl" />
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- Tech Stack Section -->
-<h2 align="center">🛠️ Tech Stack & Focus</h2>
+<!-- About Me Section -->
+<h2>🚀 About Me</h2>
 
-<table width="100%">
+- 🔧 **Infrastructure & Support:** Hardware troubleshooting, system maintenance, and network administration.
+- 🔐 **Cybersecurity:** Strong advocate for ethical hacking, reverse engineering, and secure-by-design systems.
+- 🌐 **Web Development:** Building and experimenting with modern frameworks, APIs, and full-stack tools.
+- 🧠 **Mindset:** Relentless tech tinkerer — every day is an opportunity to learn and optimize.
+- 🕹 **Off the keyboard:** Strategy gamer fueled by curiosity, creativity, and problem-solving.
+
+---
+
+<!-- Tech Stack & 2027 Roadmap -->
+<h2 align="center">🛠️ Tech Stack & 2027 Focus</h2>
+
+<table border="0" width="100%">
   <tr>
     <td width="55%" align="center" valign="middle">
       <picture>
@@ -56,11 +54,11 @@
       </picture>
     </td>
     <td width="45%" valign="top">
-      <h3>📘 2027 Roadmap & Learning</h3>
+      <h3>📘 Roadmap & Learning (2027)</h3>
       <ul>
-        <li><strong>Full-Stack Web Dev:</strong> Deepening expertise in modern JS/TS frameworks and cloud-native tools.</li>
-        <li><strong>Cybersecurity:</strong> Advanced ethical hacking, pentesting & reverse engineering.</li>
-        <li><strong>AI & Automation:</strong> Integrating smart workflows and MCP (Model Context Protocol) tooling.</li>
+        <li><strong>Modern Web & AI:</strong> Deepening expertise in full-stack frameworks, automation, and AI integrations (MCP servers).</li>
+        <li><strong>Offensive Security:</strong> Advancing skills in ethical hacking, CTF challenges, and reverse engineering.</li>
+        <li><strong>Systems & Cloud:</strong> Optimizing network reliability, virtualization, and infrastructure security.</li>
       </ul>
     </td>
   </tr>
@@ -73,61 +71,57 @@
 <p align="center">
   <a href="https://github.com/GUNNERSx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&row=1&column=6&margin-w=15&margin-h=15&theme=monokai">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&row=1&column=6&margin-w=15&margin-h=15">
-      <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&no-frame=true&row=1&column=6&margin-w=15&margin-h=15">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&row=2&column=6&margin-w=15&margin-h=15&theme=monokai">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&row=2&column=6&margin-w=15&margin-h=15">
+      <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=GUNNERSx&no-bg=true&no-frame=true&row=2&column=6&margin-w=15&margin-h=15">
     </picture>
   </a>
 </p>
 
-<!-- GitHub Stats Table -->
+---
+
+<!-- Analytics & Activity Section -->
 <h2 align="center">📊 Analytics & Activity</h2>
 
-<table width="100%">
+<table border="0" width="100%">
   <tr>
     <td width="50%" align="center">
-      <strong>General Stats</strong><br /><br />
       <a href="https://github.com/GUNNERSx">
-        <img src="https://github-readme-stats.vercel.app/api?username=GUNNERSx&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" width="100%" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=GUNNERSx&show_icons=true&hide_border=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95" alt="GitHub Stats" />
       </a>
     </td>
     <td width="50%" align="center">
-      <strong>Streak Stats</strong><br /><br />
       <a href="https://github.com/GUNNERSx">
-        <img src="https://streak-stats.demolab.com?user=GUNNERSx&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" width="100%" />
+        <img width="100%" src="https://streak-stats.demolab.com/?user=GUNNERSx&hide_border=true&theme=nightowl&background=0,000000,441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" alt="Streak Stats" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <strong>Featured Project</strong><br /><br />
       <a href="https://github.com/GUNNERSx/storyblok-mcp-server">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=GUNNERSx&repo=storyblok-mcp-server&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Latest Repo" width="100%" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=GUNNERSx&repo=storyblok-mcp-server&hide_border=true&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95" alt="Featured Repository" />
       </a>
     </td>
     <td width="50%" align="center">
-      <strong>Top Contributions</strong><br /><br />
       <a href="https://github.com/GUNNERSx">
-        <img src="https://github-contributor-stats.vercel.app/api?username=GUNNERSx&limit=2&theme=nightowl&show_owner=true&combine_all_yearly_contributions=false&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Contributions" width="100%" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GUNNERSx&layout=compact&hide_border=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Languages" />
       </a>
     </td>
   </tr>
 </table>
 
-<!-- Contribution Graph -->
 <h3 align="center">📈 Contribution Graph</h3>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GUNNERSx&bg_color=220a28&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=true" alt="Contribution Graph" width="95%" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GUNNERSx&bg_color=220a28&color=ffffff&line=c56a90&point=ffeb95&area=true&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
 
-<!-- Dynamic Daily Quote Section -->
+<!-- Daily Dynamic Quote Section -->
 <h2 align="center">🌟 Thought of the Day 🌟</h2>
 <p align="center">
-  <!-- This API automatically rotates programming & tech quotes dynamically -->
   <a href="https://github.com/GUNNERSx">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nightowl" alt="Dynamic Quote of the Day" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nightowl" alt="Daily Quote" />
   </a>
 </p>
 
@@ -136,24 +130,24 @@
 <!-- Contact Section -->
 <h2 align="center">🤝 Connect With Me</h2>
 <p align="center">
-  <a href="mailto:dembadiack3@gmail.com">
+  <a href="mailto:dembadiack3@gmail.com" target="_blank">
     <img src="./gmail.png" width="42" height="42" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/ddiack_">
-    <img src="./twitter.png" width="42" height="42" alt="Twitter / X" />
+  <a href="https://x.com/ddiack_" target="_blank">
+    <img src="./twitter.png" width="42" height="42" alt="X / Twitter" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.github.com/GUNNERSx">
+  <a href="https://www.github.com/GUNNERSx" target="_blank">
     <img src="./github.png" width="42" height="42" alt="GitHub" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/dembadiack3/">
+  <a href="https://www.linkedin.com/in/dembadiack3/" target="_blank">
     <img src="./linkedin.png" width="42" height="42" alt="LinkedIn" />
   </a>
 </p>
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:441350,100:c56a90&height=75&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:441350,100:c56a90&height=80&section=footer" width="100%" alt="Footer Wave" />
 </p>
