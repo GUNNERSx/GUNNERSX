@@ -80,12 +80,6 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3><strong>General Stats</strong></h3>
-      <a href="https://github.com/GUNNERSx">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=GUNNERSx&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&hide_border=true" alt="GitHub Stats" />
-      </a>
-    </td>
-    <td width="50%" align="center">
       <h3><strong>Streak Stats</strong></h3>
       <a href="https://github.com/GUNNERSx">
         <img width="100%" src="https://streak-stats.demolab.com/?user=GUNNERSx&theme=nightowl&background=000000&border=441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
@@ -97,12 +91,6 @@
       <h3><strong>GitHub Activity Summary</strong></h3>
       <a href="https://github.com/GUNNERSx">
         <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GUNNERSx&theme=nightowl" alt="GitHub Activity Summary" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3><strong>Top Languages</strong></h3>
-      <a href="https://github.com/GUNNERSx">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GUNNERSx&layout=compact&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&hide_border=true" alt="Top Languages" />
       </a>
     </td>
   </tr>
