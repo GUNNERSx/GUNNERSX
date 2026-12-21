@@ -80,17 +80,15 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3><strong>Streak Stats</strong></h3>
-      <a href="https://github.com/GUNNERSx">
-        <img width="100%" src="https://streak-stats.demolab.com/?user=GUNNERSx&theme=nightowl&background=000000&border=441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
       <h3><strong>GitHub Activity Summary</strong></h3>
       <a href="https://github.com/GUNNERSx">
         <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GUNNERSx&theme=nightowl" alt="GitHub Activity Summary" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <h3><strong>Streak Stats</strong></h3>
+      <a href="https://github.com/GUNNERSx">
+        <img width="100%" src="https://streak-stats.demolab.com/?user=GUNNERSx&theme=nightowl&background=000000&border=441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
       </a>
     </td>
   </tr>
