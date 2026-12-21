@@ -64,11 +64,11 @@
 
 ---
 
-<!-- Trophies Section (Reliable instance & clean SVG params) -->
+<!-- Trophies Section (Updated with reliable mirror & clean SVG params) -->
 <h2 align="center">🏆 GitHub Trophies 🏆</h2>
 <p align="center">
   <a href="https://github.com/GUNNERSx">
-    <img src="https://github-profile-trophy.vercel.app/?username=GUNNERSx&theme=dracula&no-bg=true&no-frame=true&column=6&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=GUNNERSx&theme=dracula&no-bg=true&no-frame=true&column=6&margin-w=15&margin-h=15" alt="GitHub Trophies" />
   </a>
 </p>
 
@@ -77,15 +77,15 @@
 <!-- Analytics & Activity -->
 <h2 align="center">📊 Analytics & Activity 📊</h2>
 
-<table width="100%">
+<table width="100%" border="0">
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <h3><strong>GitHub Activity Summary</strong></h3>
       <a href="https://github.com/GUNNERSx">
         <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GUNNERSx&theme=nightowl" alt="GitHub Activity Summary" />
       </a>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <h3><strong>Streak Stats</strong></h3>
       <a href="https://github.com/GUNNERSx">
         <img width="100%" src="https://streak-stats.demolab.com/?user=GUNNERSx&theme=nightowl&background=000000&border=441350&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff&hide_border=true" alt="Streak Stats" />
@@ -93,16 +93,6 @@
     </td>
   </tr>
 </table>
-
-<br />
-
-<!-- Contribution Graph (Fixed with reliable SVG endpoint) -->
-<h2 align="center">📈 Contribution Graph 📈</h2>
-<p align="center">
-  <a href="https://github.com/GUNNERSx">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GUNNERSx&bg_color=000000&color=c56a90&line=c56a90&point=ffeb95&area=true&area_color=441350&hide_border=true" alt="Contribution Graph" />
-  </a>
-</p>
 
 ---
 
